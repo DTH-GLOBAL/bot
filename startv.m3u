@@ -17,6 +17,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0009dbd048d568da6770f2&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bhb.jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 9. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1920(58).jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b127e19d048d568da6776a6&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bugra.jpg" group-title="STARTV Dizileri",TR: Tuzlu Kahve 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a97c234a46e38b3a3925061&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fd.png" group-title="STARTV Dizileri",TR: Tuzlu Kahve 2. Bölüm
@@ -2773,229 +2775,395 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_68
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_68728&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Türk Malı Aile Komedisi 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c7b0a7284d86803e13dd112a.jpg" group-title="STARTV Dizileri",TR: Türk Malı Aile Komedisi 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_68829&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 101. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8c48b04c4ad1b0a8f8fca9b8.jpg" group-title="STARTV Dizileri",TR: Beni Affet 101. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31573_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 102.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7f5bde4447af852202fee3f1.jpg" group-title="STARTV Dizileri",TR: Beni Affet 102.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31583_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 103.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2f055cad4e13a08904b93de7.jpg" group-title="STARTV Dizileri",TR: Beni Affet 103.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31585_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 104.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/61da113145cea6ce9ce66633.jpg" group-title="STARTV Dizileri",TR: Beni Affet 104.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31592_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 105.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/66a0ff094ba5b4961b859116.jpg" group-title="STARTV Dizileri",TR: Beni Affet 105.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31600_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 106.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/907b79764ba6807f664b9f1e.jpg" group-title="STARTV Dizileri",TR: Beni Affet 106.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31604_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 107.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/beni-affet-107.jpg" group-title="STARTV Dizileri",TR: Beni Affet 107.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a48e8386fed5312c8b8a2&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 108.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ba04341542c2bce67ac24a32.jpg" group-title="STARTV Dizileri",TR: Beni Affet 108.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31617_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 109. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e8f124fa475e86146792ba48.jpg" group-title="STARTV Dizileri",TR: Beni Affet 109. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31624_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 110.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b735244941048f93e4743da5.jpg" group-title="STARTV Dizileri",TR: Beni Affet 110.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31628_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 111. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/50f244ba4535ae0891f9a880.jpg" group-title="STARTV Dizileri",TR: Beni Affet 111. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31639_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 112.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/51a879564aef8b88fbe5211d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 112.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31646_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 113.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5d6812ee4cf0951a4fb5609f.jpg" group-title="STARTV Dizileri",TR: Beni Affet 113.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31655_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 114.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/12994857440584578f5d847b.jpg" group-title="STARTV Dizileri",TR: Beni Affet 114.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31660_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 115. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c7c6b7d244649eee99a97893.jpg" group-title="STARTV Dizileri",TR: Beni Affet 115. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31663_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 116.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/93a187a845af8086bb2e1ae2.jpg" group-title="STARTV Dizileri",TR: Beni Affet 116.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31674_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 117.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4fbdb5104b939059ad7a2812.jpg" group-title="STARTV Dizileri",TR: Beni Affet 117.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31680_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 118.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0b4ec54c4f1c8195238acd69.jpg" group-title="STARTV Dizileri",TR: Beni Affet 118.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31687_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 119.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e1b3e5284f99b27a77e2a93c.jpg" group-title="STARTV Dizileri",TR: Beni Affet 119.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31693_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 120. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a801d04046afa0effa9fcae8.jpg" group-title="STARTV Dizileri",TR: Beni Affet 120. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31701_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 121. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f9e009a644498b88a1995ae9.jpg" group-title="STARTV Dizileri",TR: Beni Affet 121. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31708_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 122.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5a172e7d4f1e9e6fc7715f44.jpg" group-title="STARTV Dizileri",TR: Beni Affet 122.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31712_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 123.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/70f46c834f748a95892a9e67.jpg" group-title="STARTV Dizileri",TR: Beni Affet 123.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31720_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 124.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/64eca45d41318aa940369abe.jpg" group-title="STARTV Dizileri",TR: Beni Affet 124.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31727_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 125.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/13a7fefa4562b80ef32489dc.jpg" group-title="STARTV Dizileri",TR: Beni Affet 125.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31732_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 126.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f0bb5196458cb9c0c7ce386d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 126.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31740_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 127.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0fb9f20f4f03a47659c994ac.jpg" group-title="STARTV Dizileri",TR: Beni Affet 127.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31748_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 128.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7c81c124b1089c64ef87992.jpg" group-title="STARTV Dizileri",TR: Beni Affet 128.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31755_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 129.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f95fd8324db38983f378b341.jpg" group-title="STARTV Dizileri",TR: Beni Affet 129.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31761_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 130. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/df54aa64471c8a9f75c3433f.jpg" group-title="STARTV Dizileri",TR: Beni Affet 130. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31768_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 131.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1bcc5f8b4f02b7c01fec3169.jpg" group-title="STARTV Dizileri",TR: Beni Affet 131.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31776_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 132.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ecb5c2484a2d8fb888f90176.jpg" group-title="STARTV Dizileri",TR: Beni Affet 132.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31777_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 133.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/59d51ecf43d28c3b4e6693f9.jpg" group-title="STARTV Dizileri",TR: Beni Affet 133.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31780_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 134.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e22a7f8d43a491047b0e04b9.jpg" group-title="STARTV Dizileri",TR: Beni Affet 134.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31787_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 135.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/51699d0d406bb7554a8bee14.jpg" group-title="STARTV Dizileri",TR: Beni Affet 135.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31799_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 136. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c5fcedcc46ab867eab88db7d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 136. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31805&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 137.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4428ef4c4d29856925ec4f84.jpg" group-title="STARTV Dizileri",TR: Beni Affet 137.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31814_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 138.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f7b2075341879172fd6afe2f.jpg" group-title="STARTV Dizileri",TR: Beni Affet 138.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31817_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 139.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60f8659748bf9b3b4481f19e.jpg" group-title="STARTV Dizileri",TR: Beni Affet 139.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31823_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 140.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f307ed9640ae8767f94e6b33.jpg" group-title="STARTV Dizileri",TR: Beni Affet 140.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31826_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 141.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3c44cefe4438bee699ccfbcc.jpg" group-title="STARTV Dizileri",TR: Beni Affet 141.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31834_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 1452. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ceb2c1d34c0288971bbc8aa5.jpg" group-title="STARTV Dizileri",TR: Beni Affet 1452. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_76603&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 142.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a1e04b1e43619e3904fc704e.jpg" group-title="STARTV Dizileri",TR: Beni Affet 142.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31839_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 143.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fdbadbfb49b6b78e59f267ab.jpg" group-title="STARTV Dizileri",TR: Beni Affet 143.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31845_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 144.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/97c02d234695b675c85743a5.jpg" group-title="STARTV Dizileri",TR: Beni Affet 144.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31842_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 145.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/21207dbf4293b04d43fa7c19.jpg" group-title="STARTV Dizileri",TR: Beni Affet 145.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31854_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 146. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b04f9b6d4bb88079b2e0c72d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 146. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31864_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 147.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/74c90c344e738c24fb8a7f9f.jpg" group-title="STARTV Dizileri",TR: Beni Affet 147.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31866_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 148.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/70157bb441babbf4f2d8f211.jpg" group-title="STARTV Dizileri",TR: Beni Affet 148.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31870_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 149.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/43e065df4b45ac11e752bb01.jpg" group-title="STARTV Dizileri",TR: Beni Affet 149.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31875_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 150.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e3fa2e5a4158a8b515b0a370.jpg" group-title="STARTV Dizileri",TR: Beni Affet 150.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31881_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 151.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9451a7c54692a4a8b765fb5b.jpg" group-title="STARTV Dizileri",TR: Beni Affet 151.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31891_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 152.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0b0866684538b595fdb6d2a3.jpg" group-title="STARTV Dizileri",TR: Beni Affet 152.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31897_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 1453. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/642831b44de0a60390b5489d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 1453. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_76604&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 153.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f8255ad944c8beae032e049c.jpg" group-title="STARTV Dizileri",TR: Beni Affet 153.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31900_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 154.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c1df6673496e94347cbbdb84.jpg" group-title="STARTV Dizileri",TR: Beni Affet 154.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31906_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 155.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d2f952794ef48e9c13fcdd36.jpg" group-title="STARTV Dizileri",TR: Beni Affet 155.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31912_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 156.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2c9a7d894b2a8b825e48bf95.jpg" group-title="STARTV Dizileri",TR: Beni Affet 156.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31918_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 157.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6ce836e1471d82657aaf428a.jpg" group-title="STARTV Dizileri",TR: Beni Affet 157.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_35996_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 158.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b0c4e2a5453eb275ab33abea.jpg" group-title="STARTV Dizileri",TR: Beni Affet 158.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_35958_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 159.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4553106e4d9ab1548de2c39b.jpg" group-title="STARTV Dizileri",TR: Beni Affet 159.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36013_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 160.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fdb0f46e43cc927d2ad3ffd4.jpg" group-title="STARTV Dizileri",TR: Beni Affet 160.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36016_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 161.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cdf0dd434b3abf9b60eadd6c.jpg" group-title="STARTV Dizileri",TR: Beni Affet 161.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36082_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 162.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5f1f391d4cbb9d737a6dd7ad.jpg" group-title="STARTV Dizileri",TR: Beni Affet 162.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36121&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 163.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e246be4f4477a402ee320bc6.jpg" group-title="STARTV Dizileri",TR: Beni Affet 163.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36152_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 164.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d68fd32e4513a95163ec3ec4.jpg" group-title="STARTV Dizileri",TR: Beni Affet 164.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36173&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 165.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fe9a1e5d4e4093614d6f3ddf.jpg" group-title="STARTV Dizileri",TR: Beni Affet 165.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36176_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 166.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/811d64564ae5a0830582731b.jpg" group-title="STARTV Dizileri",TR: Beni Affet 166.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36252&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 167.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/267dd9cf4fa5b4e0d7496a17.jpg" group-title="STARTV Dizileri",TR: Beni Affet 167.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36283_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 168.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/331222874166b19d038ffaba.jpg" group-title="STARTV Dizileri",TR: Beni Affet 168.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36305_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 169.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fbe667844363bc17fcc7d246.jpg" group-title="STARTV Dizileri",TR: Beni Affet 169.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36327_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 170.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5a126c004fbb9688c1d8045c.jpg" group-title="STARTV Dizileri",TR: Beni Affet 170.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36351_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 171. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7cb96fea4ddd8337e04a9ca7.jpg" group-title="STARTV Dizileri",TR: Beni Affet 171. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36493_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 172. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60506fad4260b36ca5e9a1e5.jpg" group-title="STARTV Dizileri",TR: Beni Affet 172. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36519_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 173.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c13bd37c4c38a0131c958fcf.jpg" group-title="STARTV Dizileri",TR: Beni Affet 173.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36536_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 174.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/833c26d24de1a306555e7625.jpg" group-title="STARTV Dizileri",TR: Beni Affet 174.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36551_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 175.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a2890d554b83bed7ad3cefff.jpg" group-title="STARTV Dizileri",TR: Beni Affet 175.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36571_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 176.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/449f37e0438dbead015fcc1d.jpg" group-title="STARTV Dizileri",TR: Beni Affet 176.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36614_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 177.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5d7cdd1645b1b97bde547856.jpg" group-title="STARTV Dizileri",TR: Beni Affet 177.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36647_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 178.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e967e9f9481f8365c96b3375.jpg" group-title="STARTV Dizileri",TR: Beni Affet 178.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36679_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 179. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/29a1b6554db0bdb5c733f6fe.jpg" group-title="STARTV Dizileri",TR: Beni Affet 179. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36700_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 180.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60391452443c87c6d5ff92e6.jpg" group-title="STARTV Dizileri",TR: Beni Affet 180.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36715_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 181.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d35f97624402bd5a82540fe7.jpg" group-title="STARTV Dizileri",TR: Beni Affet 181.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36737_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 182.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f9f01f4c45fe9c25eb7a66cb.jpg" group-title="STARTV Dizileri",TR: Beni Affet 182.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36751_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 183.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e6c498944c6a985de51e38cf.jpg" group-title="STARTV Dizileri",TR: Beni Affet 183.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36757_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 184.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dc65a4c7437a9681bcfdc1c4.jpg" group-title="STARTV Dizileri",TR: Beni Affet 184.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36761_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 185.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ac9085694fd0b6f557fa9048.jpg" group-title="STARTV Dizileri",TR: Beni Affet 185.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36797_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 186.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/38db2ce042899bf74396b533.jpg" group-title="STARTV Dizileri",TR: Beni Affet 186.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36836_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 187. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/603b378a41bfaae383d32c4f.jpg" group-title="STARTV Dizileri",TR: Beni Affet 187. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36840_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 188. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/692169934e6f86d4a4fb5f8a.jpg" group-title="STARTV Dizileri",TR: Beni Affet 188. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36847_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 189.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5e7d728244b1a9e37c4566ea.jpg" group-title="STARTV Dizileri",TR: Beni Affet 189.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36872_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 190.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3afacab447d3aedd96fc3708.jpg" group-title="STARTV Dizileri",TR: Beni Affet 190.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36893_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 191.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c8710575426da28aba3d542b.jpg" group-title="STARTV Dizileri",TR: Beni Affet 191.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37771_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 192.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/050c77ec416e8dc9b1507479.jpg" group-title="STARTV Dizileri",TR: Beni Affet 192.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37784_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 193.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/197b95b7410487a446694598.jpg" group-title="STARTV Dizileri",TR: Beni Affet 193.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37795_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 194.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3d2e6c144a05a1a24fe80073.jpg" group-title="STARTV Dizileri",TR: Beni Affet 194.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37796_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 195. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6f4417d3423fbfb05a25ce84.jpg" group-title="STARTV Dizileri",TR: Beni Affet 195. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37827_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 196.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/063f612b40789331999f2719.jpg" group-title="STARTV Dizileri",TR: Beni Affet 196.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37845_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 197.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2bfb2f474ce682fb00bc8d3e.jpg" group-title="STARTV Dizileri",TR: Beni Affet 197.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37846_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Beni Affet 198.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/704756824d48a5ac12c95c97.jpg" group-title="STARTV Dizileri",TR: Beni Affet 198.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37878_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 1.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ce1643674726b086bbe32944.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 1.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30935_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3c61339a497c988c76f07b6f.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30950_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/df59e78c49b3aba5b7305dd5.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30963_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 4.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/22f07ba445be9f0519342861.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 4.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30979_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eaafe65f4b6c894c8237462e.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30996_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 6.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/59835cad4c399c881ca19edf.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 6.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31008_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bfffadae496aa277b888b950.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31029_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 8.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/144c6301432fa01d6c86b736.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 8.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31049_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e25a3d2146fdbe4855228e13.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31069_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fed1603d464dbcc9a216b80e.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 10.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31086_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5bfb020e443e9cf84663ee46.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31107_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bca46dac457590acf8a32be1.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31119_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ay Tutulması 13.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6544cf114310bc864d6966f8.jpg" group-title="STARTV Dizileri",TR: Ay Tutulması 13.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538d79df7378a107c205b68&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc0b4c8c42d49a161a3ef6f0.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30376&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 89. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6a2807534faba2e7e04a792d.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 89. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_41848&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cd83be434d4286bbaa93f1a0.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30393&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/299745ed410e92b5ab8dde00.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30396&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/71796436415a866c3c4a2a26.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30403&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0a1428c24390a653e5d47a45.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30409&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c49917f34853b63dac1e1d56.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30414&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cde32bfc418dbf99dafd6d89.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30425&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/969bd13e4cf49dfea4dd173f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30432&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/23c926c547b6b3ca43ddecb5.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30436&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b158126646559df179a525fc.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30453&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/16abe08849cea0022405b691.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30459&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8636c1e946cc9dae34c28266.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30477&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/846304b54a0b986fb10c4079.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30483&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a91f93e7499ab778366da0ee.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30498&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dd53f22247b9b7a0a75582dc.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30512&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/28557dfe452f83b5fe3bb27f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30520&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f0dd15eb4b5b9ae527dab388.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30535&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/15a825364f1b9f0da205427d.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30548&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2d12c0f443cda830bb99d098.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30562&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/631a7e7f461789a81e203359.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30577&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9333825e4a1baae91b68cbef.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30586&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/91c3b904419da11abf11a676.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 22. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30602&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d22ea7d64332ae0a187a5d73.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 23. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30618&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9065e3ba448bb49efe355629.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30640&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/69190fc442f6b259b9ebbd96.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30659&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b731815f4d45810149667378.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30673&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/08c4030040a9bd79d5b1eeb1.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 27. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30692&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c6739fb64b70a6b92af805b2.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 28. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30715&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 29. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fbe998144008b4c61b94f4ee.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 29. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30730&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 30. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc3249974f6b9b7536cdc133.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 30. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30746&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 31. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1b23b8a146e88a9df06a00c7.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 31. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30774&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 32. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d21807284cd7b99f40a0089b.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 32. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30796&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 33. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6d1d404246cb8a073b575140.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 33. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30804&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 34. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f0197ab94a5f91a0019800c4.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 34. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30823&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 35. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f148bafd41a19a87d636cc86.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 35. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30838&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 36. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ba3a4cb04f0da959a16edc3a.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 36. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30854&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 37. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/48ce494147fb80d3c3f5db5a.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 37. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30877&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 38. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/10df84264aa19844cecf5e31.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 38. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30889&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 39.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/397f505c47288f4eb99a8663.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 39.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da1bf7378a107c205fdf&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 40.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7938d98e4d3a8a5390fd743c.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 40.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da1df7378a107c205fe1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 41.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a4b976714b76939199191508.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 41.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da1ef7378a107c205fe3&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 42.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0bd0b80f42929cbdc2a587d4.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 42.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da21f7378a107c205fe5&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 43. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3735292d47cf91afbe151fc0.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 43. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da22f7378a107c205fe7&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 44. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e244b5924d3caaee6e100743.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 44. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5188386fed5312c8c064&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 45.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/836cf0ea456fbc43d594735f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 45.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da23f7378a107c205fe9&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 46. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0435bc884e388048528b6181.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 46. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da25f7378a107c205feb&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 47.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e070f6084734834e821ffad4.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 47.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da26f7378a107c205fed&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 48.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2a19b20f43baa95c08c2e43e.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 48.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da27f7378a107c205fef&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 49. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/541e9d8e4c029089b65361ba.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 49. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da28f7378a107c205ff1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 50.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/85d738494a65a77d22325b78.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 50.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da29f7378a107c205ff3&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 51.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e60f7a2d46b2a7abf61fe2b7.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 51.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da2bf7378a107c205ff5&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 52.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/975349434909898da4a6060b.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 52.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da2cf7378a107c205ff7&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 53.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6027909c4d2595a0de532736.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 53.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da2df7378a107c205ff9&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 54.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e89ce7f5419a801871376d94.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 54.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da2ef7378a107c205ffb&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 55. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5b8864724e19836a82cdc376.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 55. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da30f7378a107c205ffd&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 56.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4c97a6ed484b91ae4769a9ae.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 56.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a518b386fed5312c8c066&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 57.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/35132fad470dbc89702c6b96.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 57.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da31f7378a107c205fff&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 58.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4d26818f4e6caf529cfc889a.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 58.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da32f7378a107c206001&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 59.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/86be049c4994aeccbddc7054.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 59.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da34f7378a107c206003&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 60. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6660f4db40f687520909858c.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 60. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da35f7378a107c206005&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 61.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b6d152b44118b6614b5c2c49.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 61.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da36f7378a107c206007&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 62.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9cf67ec840108fb3cbd52d5f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 62.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da38f7378a107c206009&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 63.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/08a8d058463a9da5329a7cd2.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 63.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da39f7378a107c20600b&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 64.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f96db2214e0bb54f26e5c908.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 64.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da3af7378a107c20600d&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 65.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/70177db74054918df9c52798.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 65.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da42f7378a107c20600f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 66. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8bcc6d04409ebf39df7f1658.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 66. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36059&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 67. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9d38e98e4dfab36e2a7c875a.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 67. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da4af7378a107c206013&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 68. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f0e242394557b547c4201946.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 68. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da4cf7378a107c206015&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 69.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ddcf49bb4aa39f3a991df399.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 69.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da4df7378a107c206017&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 70.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/26fe63a04d028e4d3301f372.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 70.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da4ff7378a107c206019&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 71.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b9264be54f2592e6522223b1.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 71.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da50f7378a107c20601b&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 72.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b2c782dd4206849523bbd45d.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 72.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da53f7378a107c20601f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 73.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/edad5df04de8a9d717ed98b8.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 73.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da55f7378a107c206023&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 74.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/600af1cd4e73aa55a2cdd6b8.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 74.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da57f7378a107c206027&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 76.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/900da56d49d3902b97c45b3f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 76.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a518e386fed5312c8c06a&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 77.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c41ef2714cc48edbfbf118c1.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 77.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da5cf7378a107c20602f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 78. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8be5126348848959907c9c00.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 78. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da5ff7378a107c206033&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 79. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2f5ca1f04d2eab799839dd5f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 79. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da63f7378a107c206039&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 80. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c49089c549fe823adae3c54f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 80. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da65f7378a107c20603d&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 81.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8058466c4e1fb5701b335ab0.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 81.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da67f7378a107c20603f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 82.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d3875f4d41f68fefd3a03119.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 82.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5191386fed5312c8c06c&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 83. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f44f6dd4d0882b06dc1b18f.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 83. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da6cf7378a107c206047&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 84. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/33f5c2334c6195d34a092f51.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 84. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da6ef7378a107c206049&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 85.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ddde6a0642169f1e59093469.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 85.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da72f7378a107c20604f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 86. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/050cb4fb468db9393438b3ca.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 86. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da73f7378a107c206051&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 87. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/be525a8d427e98ba77d9e99b.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 87. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da76f7378a107c206055&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 88. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d848e4aa4fff8c1838ca1291.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 88. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da78f7378a107c206059&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 90. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7ebc873f49f8b28aa633e7bb.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 90. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da7df7378a107c206061&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 91.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0836df244db18dc95503affc.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 91.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da81f7378a107c206065&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 92.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5b96ce7a4b75b6ef84121045.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 92.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5193386fed5312c8c06e&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 93. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/15d697bd4019908029909ebf.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 93. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da85f7378a107c20606b&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 94. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/399b57d34d4abd5a6a7a766b.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 94. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5194386fed5312c8c070&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 95. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/718c1f994d02bf1c51088321.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 95. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da88f7378a107c206071&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Behzat Ç. 96. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/136b09e540fd99164aa5abf9.jpg" group-title="STARTV Dizileri",TR: Behzat Ç. 96. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6538da8ef7378a107c206075&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/154e87ea4f2e86832fc9e0c6.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30363&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d7e04a7d497fa10b6ef55e48.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30366&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1a1a9a7e40378aaecb7804bf.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30368&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/66c3ad824a51b489265acabc.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30369&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b8bddd2049089d26c31fd15a.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30371&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2e57a13441df91e4364843c4.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30374&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/484723e04642b4f8c00a2d00.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30381&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/069d962b4af0b183e03cf6c5.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30386&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dfb196174ff8a6fccd5a280a.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30387&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/790de06b49bc9880e86f9e19.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30390&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/71d1e99a474d8ca06980cf56.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30398&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f1a85ef44f049dd6157d254a.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30405&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a93c5c264f0a89d89b299929.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30416&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d9d3725c4dd784c42825eade.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30421&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f1f429dc430da27130f454ec.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a51cf386fed5312c8c08f&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b39fd4364bb8af03c57cc5f0.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30429&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/091833a6419bb2fdd809c83f.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30448&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ba4653c14e2285d6ce8989a4.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30461&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7039cd714fcc8dd298b1d0c8.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30464&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d7c099504dd0a4a9ed8b4743.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30481&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6f9b39de47e0ad4db0b36cf7.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30493&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 22.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/989e21994c5b8e4c0142b51a.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 22.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30502&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eb2bc3d743cca076835a411e.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 23. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30518&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b76aa0144771843ddd41781b.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30533&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f1c2adc14c728eb82da69be2.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30539&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/24b781ea4a47839e95120857.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30559&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e4c1dc7f4d19a889c4b64185.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 27. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30571&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a25948a848668d2401ca7b74.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 28. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30613&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 29. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f1b307ce4012b41917bf2fb8.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 29. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30636&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 30. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9b72ff4440e184eb5a39f381.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 30. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30672&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 31. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0a654c9846a894eccdac5a01.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 31. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30691&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 32. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f1bf9a8b4325bc9275244ed3.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 32. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30708&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 33. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7c0c26e140b487609b2a429f.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 33. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30726&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 34. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8f7ea55647f0bbe8d46ac406.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 34. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30745&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 35. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6c9b76d14e5698bb4cf29995.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 35. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30766&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 36. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/76b1a2264ca387e71b9aa35e.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 36. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30787&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 37. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0ade6b194fcf8fe02789d5ae.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 37. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30811&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 38. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9bab6da040319b0bf8c2e26d.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 38. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30820&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 39. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6ac44543480f8dd912ffbd12.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 39. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30837&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 40. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4bdae18f4255bd66955c968a.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 40. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30852&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 41. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/10fa40e74f599f78769a5257.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 41. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30866&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 42. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1814e8664776b46147f9d840.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 42. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30876&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 43. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/339ab0c14f009d056937296e.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 43. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30892_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 44. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc7a843d40e8aefcd31f17c9.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 44. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30896_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 45. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/97b7c85b4439a0d983fbdf07.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 45. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30904_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 46. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7d5e875b4b548d321854baf7.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 46. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30912_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 47. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d217c2f04292a28a26289a23.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 47. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30916_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Dürüye'nin Güğümleri 48. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6cdaadd44bfaa30ca3ac7b33.jpg" group-title="STARTV Dizileri",TR: Dürüye'nin Güğümleri 48. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30927_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ateşe Yürümek 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/42c711444b54a98de1d741db.jpg" group-title="STARTV Dizileri",TR: Ateşe Yürümek 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a524e386fed5312c8c0d3&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ateşe Yürümek 2.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2a2617d24b9793659e743871.jpg" group-title="STARTV Dizileri",TR: Ateşe Yürümek 2.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5250386fed5312c8c0d6&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ateşe Yürümek 3.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7eee480347d393122cfa5d91.jpg" group-title="STARTV Dizileri",TR: Ateşe Yürümek 3.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5252386fed5312c8c0d8&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Ateşe Yürümek 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c79aa7d74214b37abd9b1fb8.jpg" group-title="STARTV Dizileri",TR: Ateşe Yürümek 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5253386fed5312c8c0da&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 57.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/473c9f3e4af9bc328495a40d.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 57.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5266386fed5312c8c0f0&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 69.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3d83aad34b839834e5791aae.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 69.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30288&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 70.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/573d243a4417905c96200d7c.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 70.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30287&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 71.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d1b6d4a94a45935b9e737734.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 71.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30286&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 72.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/63a1c85242c9b3e94a65cc55.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 72.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a5260386fed5312c8c0e8&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 73.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5285da7b418995ab1c6eaa12.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 73.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30284&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 74.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0191b0784a768091c2523052.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 74.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30282&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 75. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6def1cab43c88feef8e56ee2.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 75. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30281&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 76.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1e8d054348c68f5beb61438c.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 76.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30280&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 77. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/40e1ecd64bb18e7ba66e9d5b.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 77. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30279&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 78.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/89b58b1e4480be744a88e20a.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 78.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30278&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 79.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0a1f2da1410ea57a20586bb3.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 79.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30290&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 80. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/76cadba54dbdbf6bb0af44d2.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 80. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30295&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar Küçük Kadınlar" tvg-logo="" group-title="STARTV Dizileri",TR: Küçük Kadınlar Küçük Kadınlar
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30298&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 81.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2f259bf84be5a2d8531f5a18.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 81.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30302&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar Yeliz ihaneti nasıl öğrendi?" tvg-logo="https://media.startv.com.tr/star-tv/images/2cb201bd45bc874d8c4028b9.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar Yeliz ihaneti nasıl öğrendi?
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_33867&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar Ozan Armi'nin davranışlarından şüpheleniyor!" tvg-logo="https://media.startv.com.tr/star-tv/images/ae6402374c20a3bbac4c002e.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar Ozan Armi'nin davranışlarından şüpheleniyor!
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_34189&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar Ozan ve Armi yakınlaşıyor mu?" tvg-logo="https://media.startv.com.tr/star-tv/images/8a07a352440381980c830680.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar Ozan ve Armi yakınlaşıyor mu?
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_34197&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 82. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/62d3401342f09fafb018374a.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 82. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30307&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 83. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1526c9764cfba456a4c99a0c.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 83. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30313&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 84.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/730bfaea415b9f8cc74fb0ce.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 84.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30319&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 85. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ed158f594cb788d2e33c8db4.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 85. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30323&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 86. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dc2c3959438abad96cb300c6.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 86. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30329&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 87. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0228ef3a499182794a2ac9eb.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 87. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30335&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 88. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0af93671460a9af39242db29.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 88. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30341&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 89. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7e6ff0514e97b2064df05200.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 89. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30346&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 90.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/303284a54ef8b1768ae32d9c.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 90.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30349&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 91. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cb83c8dd44ed9171b8695533.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 91. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30353&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 92. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/da5c0ef042a49beb6f5f0ed2.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 92. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30358&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 93. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/23018b5a4fbdad80da3c41da.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 93. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30372&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 94. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6a226ebb4a6a854ebace35ef.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 94. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30380&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 95. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/285a8d734f718d63979563b6.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 95. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30384&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 96. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d5d57180411683c07445e9c4.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 96. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30391&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 97. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/24f60d9341ffbcff9a50fc34.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 97. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30395&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 98. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bbc9b7554bd1b3f69ce85b0f.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 98. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30400&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 99. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a6a6162840c4a75e3c290635.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 99. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30407&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 100. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6caf71fe454e823c3276e407.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 100. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30412&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 101. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6645847148c98efd7139e795.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 101. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30418&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 102. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d437b6064fd3a4cb20737b28.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 102. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30423&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 103. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0702820c4483be116e25fc9e.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 103. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30431&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 104. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f50a87ca4f9d8e9bbc2688e4.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 104. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30437&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 105. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a10beced4fc78e9dbd87c223.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 105. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30451&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 106. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3e02c9b84dbf895552cb78c6.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 106. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30456&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 107. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dbe6e115431d88d716620237.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 107. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30462&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 108. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/061326be4307a6d8bcc5e8e0.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 108. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30466&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 109. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/854b6a6741058196ab01bfdc.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 109. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30486&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 110. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3930af804c138f2ea6046901.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 110. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30495&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 111. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79e2792e49d7a908affb46e3.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 111. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30510&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Küçük Kadınlar 112. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d91144ca4259bfcf8530cb8d.jpg" group-title="STARTV Dizileri",TR: Küçük Kadınlar 112. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30519&SecretKey=NtvApiSecret2014*&.m3u8
