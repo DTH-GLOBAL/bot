@@ -79,6 +79,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b07fb52d048d568da6772c9&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sevdiğim Sensin 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1290.jpg" group-title="STARTV Dizileri",TR: Sevdiğim Sensin 27. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1150e9d048d568da677632&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sevdiğim Sensin 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/sevdigim(6).jpg" group-title="STARTV Dizileri",TR: Sevdiğim Sensin 28. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b192912d048d568da677937&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çirkin 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/kapak(47).jpg" group-title="STARTV Dizileri",TR: Çirkin 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69c7edd6c51e175df4aee164&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çirkin 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cirkin1920.jpg" group-title="STARTV Dizileri",TR: Çirkin 2. Bölüm
@@ -3365,179 +3367,85 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64273&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yüksek Sosyete 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9c48b5044387aafba97744b3.jpg" group-title="STARTV Dizileri",TR: Yüksek Sosyete 26. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64409&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ac5e09bc48e7b63391bfe3fb.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61201&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/46b27a684dd7a07d33cd7e10.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61355&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ace1e864cef9c896bf26983.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61490&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e4c92d8348e6a99d0cbb7c15.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61618&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fcd8167e4e3b8e1656bed1e0.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61727&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6350900c47b8859a3451aa52.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61838&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4896067943759581e5e29f24.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61952&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d36d3f8344de9ed47aa0760d.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62038&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2237498a42a4bd9b9325af0a.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62201&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/677b796e47d6aa6afc906adc.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62326&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/258cc75c427b982d6ff1ba5f.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62423&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e00a12d740179e1dc3cddacb.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62507&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hanım Köylü 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0c535b5f48528b297fc053fd.jpg" group-title="STARTV Dizileri",TR: Hanım Köylü 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62579&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/07b45dda41d7851b0ba102ee.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59561&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e3ce60ad4f82a136bca10337.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59717&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2eb765304597a123e1d87117.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59882&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0f8b86ab41b0a79894d3a399.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60038&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d014a0fc40b08529660c6c70.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60171&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79835cd5496abd376c2610af.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60317&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d2c0cb504f35a01febb7847c.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60442&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/43a6a27a40588e50b8085817.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60597&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f3e8e98345c1aeef2bda08db.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60705&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e57a37fd4a489cb3e32c8332.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60826&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c055e7a54fdd9e9293a01164.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_60967&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dfa8969e46db91d1dec59ee8.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61095&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3610a2e54901bce55959274c.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61275&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/91b4cc1a4f71862c5cd1d71f.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61454&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Göç Zamanı 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7a256b97482cbdc4089ec4c4.jpg" group-title="STARTV Dizileri",TR: Göç Zamanı 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_61539&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ffe09f3b4963940f75bc90ed.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57560&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e82eef494a8ba2ff503dcb07.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57676&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3bff47514bc5a6a7d4187770.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57780&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e8f75f8a42fd8c8b7311e461.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58010&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7e2c2f63491bbb6a06ebe263.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58105&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/621e6bf0435cbc5c663e7eef.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58248&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9422daef42d4bf1a36ac1edc.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58373&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9b1cfdd240fcbfb39d22ff63.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58523&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9f3e29d2440e96dc74dbde83.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58659&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ad1abd142d0a3ff51410523.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58808&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ab44fd244cd9ba4b15d0194.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58955&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/569f05344a818feb975208ed.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59056&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hatırla Gönül 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e5eb8ad0440cb0f6c8357af8.jpg" group-title="STARTV Dizileri",TR: Hatırla Gönül 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_59156&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7e51d70448380b2dab242fd.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56476&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/980cd91246f18e0497599608.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56553&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d2217519472f8c1eefefbb40.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56604&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2d8404754504a055dae328d6.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56672&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c7db415f462c8588c53f1d0e.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56733&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ae8496ab456781a002cb798e.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56759&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5eb998dd465fb529844a5e68.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56831&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f589fc7a403bb12a55957116.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56887&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/80cdb1ee42b0b85c666e5d41.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_56936&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2e74e8314301b993f1b5d379.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57002&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dfa072914db1800e4fa0df1b.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57059&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a9ce9240413fb9c9d9429431.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57142&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bc56cb9e41538a7ef3504bc0.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57249&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a0fd09c04d4dab67bbde8dbf.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57332&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/41f0bdb84e1193f172aa4ca1.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57421&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1f593d924ecbbdd775c86fd5.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 16. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57487&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/428e673a4f11a31c1ef2bab5.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 17. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57669&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/480792d446c0a5ba3e567982.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 18. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57782&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c7cc8a0546c7ac7c5b5b42a7.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 19. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57880&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2ed1873f481f9e8b4dd06aa8.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 20. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58003&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cdaffefa4c64a5a94e632e97.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 21. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58099&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8620af6447ed8e2569946849.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 22. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58236&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Çilek Kokusu 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/58d335214f68a414e5af6b76.jpg" group-title="STARTV Dizileri",TR: Çilek Kokusu 23. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58387&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 1.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f659ca5043c4b721f13a431a.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 1.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36936_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 2.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0e2a9ae545feac06aa7cb041.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 2.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37056_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 8.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/39c7a6f843659a973fd8e0dd.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 8.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37786_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 9.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c1c3c3974801b73f4b7e4d93.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 9.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37909_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/295593024832964745be94fb.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38174_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar Sudan Bıkmış Balıklar Salı 20.00'de Star'da!" tvg-logo="https://media.startv.com.tr/star-tv/images/cb8fa32941999146e1ecefab.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar Sudan Bıkmış Balıklar Salı 20.00'de Star'da!
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36736&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 6.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9d602b5c46ffb1a59d0802da.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 6.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37502_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 10. Bölüm Fragmanı" tvg-logo="https://media.startv.com.tr/star-tv/images/833d1db040a39e0e729927ae.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 10. Bölüm Fragmanı
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37970&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Sudan Bıkmış Balıklar 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ce18a6244ffc88e8eaada84d.jpg" group-title="STARTV Dizileri",TR: Sudan Bıkmış Balıklar 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38062_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b815c02f481c81c261ff7370.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30265&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 2.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6fa31bae42f5b06b807a556c.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 2.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30267&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/72389e8743b2bed530241658.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30271&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5ae83acb4c3d8c29422e2497.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30276&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4b45a4134d079d852462dc9e.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30293&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b0b6ae6e4188892fa7b5e0c3.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30299&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4465069a4031b787331adddb.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30304&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/320701f64403b4197aaef175.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30309&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9ca0259646f38f817fa6b58b.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30318&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4faa2dac497ea7a75cdc3562.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 10.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30324&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a724783e4c12be71fa3ad284.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30330&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7551270140a7982f3e21a381.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30336&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eeb1d2484210acc51bf26f04.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30355&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6705db6744e9af9655d5edef.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a52b8386fed5312c8c15e&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Cümbür Cemaat Aile 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/44393c7547cbaef9a02d4767.jpg" group-title="STARTV Dizileri",TR: Cümbür Cemaat Aile 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30362&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/05a5a41c4ef29383166e3b7f.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51885&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ba28fec5455286d7e0f40131.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52018&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3a0ca8bb46aca0d2e822dcca.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52171&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8a0889724ce88ff7f2c6564d.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52291&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/07755ba045a8aa3298b50ea3.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52425&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ea1deead4f28b3505f82d62e.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52557&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c2d875c848f3b091c6ae485e.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52696&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e86c03364b48b307403ba591.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52841&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/89abb8814a13821c651a2353.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52961&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c9074fac4ab0a84a4ad21689.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53112&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/88d4eb8549f1a54ce5a86ddd.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53275&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bfa8248a40ceaf6bc46eacb6.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53400&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eca32bf34576b35fc955d73d.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53627&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b6f701374496a71b495a2be3.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53748&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/626455c84fecbb61dfbf18fa.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53897&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/84eb59214f8b83c9ef0ff73f.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54039&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6318ea1f4e1ba2222221b2e3.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54186&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e44e1e2d445bbc9b55f7b751.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54319&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/40a80c674fabbfc76db4c527.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54461&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6576735f4d71ac4cc944b96b.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54617&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b73c7fc84a36912749a9178e.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54755&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d5d0fc834f398ecdf70322bc.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 22. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54856&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6e5fad3c42b593c975dc73ca.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 23. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55019&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eb1b96634b2398bd43b5b630.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55146&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f90708c84c888f7612893b1d.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55284&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/87aa3efe47b396dc30538508.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55426&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6b8ae5fb4061bf9d5066aa83.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 27. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55541&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Gönül İşleri 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9f38bb284679a49ed3452c40.jpg" group-title="STARTV Dizileri",TR: Gönül İşleri 28. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_55670&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 1.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ebf1f7dc48aba73fbf765723.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 1.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31362_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 2.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/18ccc73640f399b2b7832dd9.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 2.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31390_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 3.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/08e20cb54c57b61e9718df78.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 3.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31418_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/76e497644596bdd4aeb613a8.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31437_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/981cb14d480c816be463cf94.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31467_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 6.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/199aff1f4137a4e266323cf0.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 6.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31515_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/687b0c0b438580b5318d9757.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31539_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 8.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cfa40deb4a48bdc7b6b46a98.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 8.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31570_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1a5f07b7422a94a0d197f447.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31633_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1890c1294bfd861d36d279f4.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 10.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31675_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/830665534df39e693300a151.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31699_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 12.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/255dc77f4d1ba1ac1cca13f8.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 12.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31745_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Koyu Kırmızı 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ad4b3a44408bb7e75d2ac9c.jpg" group-title="STARTV Dizileri",TR: Koyu Kırmızı 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31766_p1&SecretKey=NtvApiSecret2014*&.m3u8
